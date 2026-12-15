@@ -49,7 +49,7 @@ const sourceData = [
   { name: "Slack", value: 42 },
   { name: "GitHub", value: 25 },
   { name: "Jira", value: 18 },
-  { name: "Other", value: 15 },
+  { name: "Other", value: 10 },
 ];
 
 function Sidebar() {
