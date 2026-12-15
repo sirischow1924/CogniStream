@@ -1,3 +1,4 @@
+
 # CogniStream – Developer Flow-State & Cognitive Load Analytics
 
 ## Project Overview
@@ -110,3 +111,6 @@ CogniStream/
 7. Cognitive workload indicators.
 
 **Note:** Initial dashboard
+
+# CogniStream
+
