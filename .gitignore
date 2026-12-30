@@ -30,3 +30,10 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+# Airflow environment and secrets
+airflow/.venv/
+airflow/.env
+airflow/__pycache__/
+airflow/logs/
+airflow/*.db
